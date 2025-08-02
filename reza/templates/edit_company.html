@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>ویرایش شرکت</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+</head>
+<body class="container py-5">
+
+    <h2 class="mb-4 text-center">✏️ ویرایش اطلاعات شرکت</h2>
+
+    <form method="POST">
+        <div class="mb-3">
+            <label for="name" class="form-label">نام شرکت</label>
+            <input type="text" class="form-control" id="name" name="name" value="{{ company.name }}" required>
+        </div>
+        
+        <div class="mb-3">
+            <label for="card" class="form-label">شماره کارت</label>
+            <input type="text" class="form-control" id="card" name="card" value="{{ company.card }}">
+        </div>
+
+        <div class="mb-3">
+            <label for="shaba" class="form-label">شماره شبا</label>
+            <input type="text" class="form-control" id="shaba" name="shaba" value="{{ company.shaba }}">
+        </div>
+
+        <div class="mb-3">
+            <label for="owner" class="form-label">نام صاحب کارت</label>
+            <input type="text" class="form-control" id="owner" name="owner" value="{{ company.owner }}">
+        </div>
+
+        <div class="mb-3">
+            <label for="debt" class="form-label">بدهی (تومان)</label>
+            <input type="number" class="form-control" id="debt" name="debt" value="{{ company.debt }}">
+        </div>
+
+        <div class="mb-3">
+            <label for="date" class="form-label">تاریخ ثبت</label>
+            <input type="text" class="form-control" id="date" name="date" value="{{ company.date }}">
+        </div>
+
+        <div class="d-flex justify-content-between">
+                        <button type="submit" class="btn btn-primary">ذخیره تغییرات</button>
+        </div>
+    </form>
+
+</body>
+</html>
